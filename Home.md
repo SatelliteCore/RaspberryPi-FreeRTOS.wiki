@@ -15,7 +15,7 @@ $ mkdir projects
 $ cd projects/
 $ mkdir freertos-dev
 $ cd freertos-dev/
-$ git clone https://github.com/jameswalmsley/RaspberryPi-FreeRTOS.git
+$ git clone https://github.com/smolt/RaspberryPi-FreeRTOS.git
 ```
 
 ## Build it

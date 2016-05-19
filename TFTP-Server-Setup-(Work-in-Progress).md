@@ -33,6 +33,17 @@ At this point, a new file is made. Enter into it:
     }
 
 Exit (^X), save (Y), and close file (Enter)
-***
 
-### more to come...
+## Create directory for TFTP to serve up to Pi
+
+    $ sudo mkdir /tftpboot
+    $ sudo chmod -R 777 /tftpboot
+    $ sudo chown -R nobody /tftpboot
+    $ sudo /etc/init.d/xinetd restart
+
+## Test TFTP Server
+
+    $ echo >/tftpboot/hi Hello There
+    $ tftp localhost
+    tftp> get hi
+    tftp> quit

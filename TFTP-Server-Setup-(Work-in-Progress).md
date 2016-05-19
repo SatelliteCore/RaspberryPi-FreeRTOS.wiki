@@ -1,11 +1,22 @@
 A TFTP server makes maneuvering kernel.img from your computer to RPi easier and serves as a way to get debug files.
 ***
 
-## VirtualBox Configuration
+## Network Configuration
+
+### For VirtualBox Users:
 
 * Select Settings/Network/Adapter 2
 * Enable network adapter attached to Bridged Adapter
 * Select Name as Ethernet
+
+### For Ubuntu 14.04 LTS Users
+
+* Open System Settings
+* Select Network/Wired/Options/IPv4 Settings
+* Select Method as Manual
+* Add new address: 192.168.4.1
+* Netmask as 255.255.255.0, Gateway as 0.0.0.0
+* Save
 
 ## Get and Configure TFTP
 
@@ -47,3 +58,5 @@ Exit (^X), save (Y), and close file (Enter)
     $ tftp localhost
     tftp> get hi
     tftp> quit
+
+Now you're ready to load kernels onto RPi and get debug kernels!
